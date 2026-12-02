@@ -1,0 +1,223 @@
+:root {
+    --bg: #f5f1ea;
+    --surface: #ffffff;
+    --surface-alt: #faf7f2;
+    --text: #1f1d1b;
+    --text-muted: #6b6560;
+    --accent: #1f3a3a;
+    --accent-hover: #2b4d4d;
+    --border: #e8e2d8;
+    --shadow: 0 4px 24px rgba(31, 58, 58, 0.08);
+    --shadow-hover: 0 8px 32px rgba(31, 58, 58, 0.12);
+    --radius: 18px;
+    --radius-sm: 12px;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #14100c;
+        --surface: #1c1814;
+        --surface-alt: #221d18;
+        --text: #f0ece5;
+        --text-muted: #9a938a;
+        --accent: #7ab8b0;
+        --accent-hover: #93c9c2;
+        --border: #2a2520;
+        --shadow: 0 4px 24px rgba(0, 0, 0, 0.3);
+        --shadow-hover: 0 8px 32px rgba(0, 0, 0, 0.4);
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    line-height: 1.5;
+    padding: 24px 16px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.card {
+    width: 100%;
+    max-width: 440px;
+    background: var(--surface);
+    border-radius: var(--radius);
+    padding: 40px 28px 28px;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+.avatar {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--accent), var(--accent-hover));
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow);
+}
+
+.avatar__initials {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 600;
+    color: #f5f1ea;
+    letter-spacing: 1px;
+}
+
+.hero__name {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.25;
+    margin-bottom: 6px;
+    color: var(--text);
+}
+
+.hero__specialty {
+    font-size: 15px;
+    color: var(--text-muted);
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+}
+
+.consultorios {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.consultorio {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 20px 20px 18px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.consultorio:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-hover);
+}
+
+.consultorio__head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.consultorio__name {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.consultorio__tag {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: var(--text-muted);
+    background: var(--surface);
+    padding: 4px 10px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+}
+
+.consultorio__address,
+.consultorio__hours {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-bottom: 4px;
+}
+
+.consultorio__hours {
+    margin-bottom: 16px;
+}
+
+.btn {
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s ease, transform 0.1s ease;
+    letter-spacing: 0.2px;
+}
+
+.btn--primary {
+    background: var(--accent);
+    color: #f5f1ea;
+}
+
+.btn--primary:hover {
+    background: var(--accent-hover);
+}
+
+.btn--primary:active {
+    transform: scale(0.98);
+}
+
+@media (prefers-color-scheme: dark) {
+    .btn--primary {
+        color: #14100c;
+    }
+}
+
+.footer {
+    text-align: center;
+    margin-top: 32px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+}
+
+.footer p {
+    font-size: 12px;
+    color: var(--text-muted);
+    letter-spacing: 0.3px;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 16px 12px;
+    }
+    .card {
+        padding: 32px 20px 24px;
+    }
+    .hero__name {
+        font-size: 22px;
+    }
+    .avatar {
+        width: 96px;
+        height: 96px;
+    }
+    .avatar__initials {
+        font-size: 36px;
+    }
+}
