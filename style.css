@@ -13,21 +13,6 @@
     --radius-sm: 12px;
 }
 
-@media (prefers-color-scheme: dark) {
-    :root {
-        --bg: #14100c;
-        --surface: #1c1814;
-        --surface-alt: #221d18;
-        --text: #f0ece5;
-        --text-muted: #9a938a;
-        --accent: #7ab8b0;
-        --accent-hover: #93c9c2;
-        --border: #2a2520;
-        --shadow: 0 4px 24px rgba(0, 0, 0, 0.3);
-        --shadow-hover: 0 8px 32px rgba(0, 0, 0, 0.4);
-    }
-}
-
 * {
     margin: 0;
     padding: 0;
@@ -150,13 +135,6 @@ body {
     box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-    .consultorio__logo {
-        background: #f0ece5;
-        border-color: var(--accent);
-    }
-}
-
 .consultorio__name {
     font-family: 'Playfair Display', serif;
     font-size: 20px;
@@ -222,12 +200,6 @@ body {
 
 .btn--primary:active {
     transform: scale(0.98);
-}
-
-@media (prefers-color-scheme: dark) {
-    .btn--primary {
-        color: #14100c;
-    }
 }
 
 .footer {
