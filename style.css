@@ -137,13 +137,13 @@ body {
 }
 
 .consultorio__logo {
-    width: 32px;
-    height: 32px;
+    width: 92px;
+    height: 92px;
     border-radius: 50%;
     object-fit: contain;
     background: #ffffff;
     border: 2px solid var(--accent);
-    padding: 3px;
+    padding: 6px;
     flex-shrink: 0;
     box-sizing: border-box;
 }
