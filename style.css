@@ -67,8 +67,8 @@ body {
 }
 
 .avatar {
-    width: 128px;
-    height: 128px;
+    width: 96px;
+    height: 96px;
     border-radius: 50%;
     background: linear-gradient(135deg, var(--accent), var(--accent-hover));
     margin: 0 auto 20px;
@@ -252,7 +252,7 @@ body {
         font-size: 22px;
     }
     .avatar {
-        width: 112px;
-        height: 112px;
+        width: 84px;
+        height: 84px;
     }
 }
